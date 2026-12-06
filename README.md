@@ -1,8 +1,8 @@
 # World News Front Page — Sunday 6 December 2026
 
 [![make.fun bounty](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
-[![make.fun rank](https://make.fun/badge/news-image-20261206/{owner}/{repo}/rank.svg)](https://make.fun/bounty/news-image-20261206)
-[![make.fun reward](https://make.fun/badge/news-image-20261206/{owner}/{repo}/reward.svg)](https://make.fun/bounty/news-image-20261206)
+[![make.fun rank](https://make.fun/badge/news-image-20261206/st0ne05/makefun-news-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![make.fun reward](https://make.fun/badge/news-image-20261206/st0ne05/makefun-news-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
 
 Entry for the [make.fun `news-image-20261206` bounty](https://make.fun/bounty/news-image-20261206): *"Sum up 6 December's world news in one image."*
 
